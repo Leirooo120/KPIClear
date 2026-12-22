@@ -1,0 +1,1 @@
+Extraia a V23 original e depois Atualizacao_V23.zip na mesma pasta. Copie Abrir_KPI_Clear.exe do repositório para essa pasta antes de compilar. Consulte ABERTURA.txt dentro da atualização.
